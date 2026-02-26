@@ -1,12 +1,12 @@
 .{
     .name = .libxml2,
-    .version = "2.11.5",
+    .version = "2.11.9",
     .fingerprint = 0xf268267b0b8b040d,
     .paths = .{""},
     .dependencies = .{
         .libxml2 = .{
-            .url = "https://deps.files.ghostty.org/libxml2-2.11.5.tar.gz",
-            .hash = "N-V-__8AAG3RoQEyRC2Vw7Qoro5SYBf62IHn3HjqtNVY6aWK",
+            .url = "https://github.com/GNOME/libxml2/archive/refs/tags/v2.11.9.tar.gz",
+            .hash = "N-V-__8AAPPYoQFglvmHuG0nUcNqbb1Rm0eK7420oOepmsWX",
             .lazy = true,
         },
     },

@@ -778,7 +778,9 @@ pub const PageListFormatter = struct {
                     m.map.append(m.alloc, .{
                         .node = chunk.node,
                         .x = coord.x,
-                        .y = @intCast(coord.y),
+                        .y = std.math.cast(size.CellCountInt, coord.y) orelse {
+                            @panic("coord.y exceeds CellCountInt range");
+                        },
                     }) catch return error.WriteFailed;
                 }
             }

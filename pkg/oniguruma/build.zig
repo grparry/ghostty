@@ -83,8 +83,8 @@ fn buildLib(b: *std.Build, module: *std.Build.Module, options: anytype) !*std.Bu
             .style = .{ .cmake = upstream.path("src/config.h.cmake.in") },
         }, .{
             .PACKAGE = "oniguruma",
-            .PACKAGE_VERSION = "6.9.9",
-            .VERSION = "6.9.9",
+            .PACKAGE_VERSION = "6.9.10",
+            .VERSION = "6.9.10",
             .HAVE_ALLOCA = true,
             .HAVE_ALLOCA_H = true,
             .USE_CRNL_AS_LINE_TERMINATOR = false,

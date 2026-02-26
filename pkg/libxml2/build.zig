@@ -123,7 +123,7 @@ pub fn build(b: *std.Build) !void {
 pub const Version = struct {
     pub const major = "2";
     pub const minor = "11";
-    pub const micro = "5";
+    pub const micro = "9";
 
     pub fn number() []const u8 {
         return comptime major ++ "0" ++ minor ++ "0" ++ micro;
